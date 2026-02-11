@@ -1,6 +1,6 @@
 {
   "files": {
-    "main.css": "/Genova-Labs/static/css/main.4bc208ec.css",
+    "main.css": "/Genova-Labs/static/css/main.9ce791e7.css",
     "main.js": "/Genova-Labs/static/js/main.1dac8db3.js",
     "static/js/453.fa6bf927.chunk.js": "/Genova-Labs/static/js/453.fa6bf927.chunk.js",
     "static/media/bg.mp4": "/Genova-Labs/static/media/bg.b9c62fbd6ae41ae44ded.mp4",
@@ -30,12 +30,12 @@
     "static/media/ai.svg": "/Genova-Labs/static/media/ai.f273e100a67c39bd89c6a42122b8ce75.svg",
     "static/media/optogenetics.svg": "/Genova-Labs/static/media/optogenetics.6a02e37c13c0ec0f78e4bb24d6f9a9a8.svg",
     "index.html": "/Genova-Labs/index.html",
-    "main.4bc208ec.css.map": "/Genova-Labs/static/css/main.4bc208ec.css.map",
+    "main.9ce791e7.css.map": "/Genova-Labs/static/css/main.9ce791e7.css.map",
     "main.1dac8db3.js.map": "/Genova-Labs/static/js/main.1dac8db3.js.map",
     "453.fa6bf927.chunk.js.map": "/Genova-Labs/static/js/453.fa6bf927.chunk.js.map"
   },
   "entrypoints": [
-    "static/css/main.4bc208ec.css",
+    "static/css/main.9ce791e7.css",
     "static/js/main.1dac8db3.js"
   ]
 }
