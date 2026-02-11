@@ -1,0 +1,29 @@
+[
+    {
+        "id": 1,
+        "title": "Optogenetics-enabled discovery of novel aging pathways",
+        "date": "Sep 4, 2025",
+        "excerpt": "Our latest research reveals how light-controlled proteins can unlock new mechanisms in cellular aging.",
+        "slug": "/news/optogenetics",
+        "bgColor": "#FFFFFF",
+        "textColor": "#222F30"
+    },
+    {
+        "id": 2,
+        "title": "AI-driven chemistry for longevity therapeutics",
+        "date": "Aug 15, 2025",
+        "excerpt": "Machine learning accelerates the identification of small molecules with potent anti-aging properties.",
+        "slug": "/news/ai-chemistry",
+        "bgColor": "#445E5F",
+        "textColor": "#ffffff"
+    },
+    {
+        "id": 3,
+        "title": "Integrated Biosciences raises Series B to scale platform",
+        "date": "Jul 22, 2025",
+        "excerpt": "New funding will expand our automated chemistry lab and computational biology team.",
+        "slug": "/news/series-b",
+        "bgColor": "#222F30",
+        "textColor": "#ffffff"
+    }
+]
