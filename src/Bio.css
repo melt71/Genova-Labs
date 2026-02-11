@@ -519,6 +519,14 @@
    .sec-text0 {
     gap: 40px;
    }
+
+   .cont-box-number {
+    left: 320px;
+   }
+
+   .cont-box-number2 {
+    left: 320px;
+   }
 }
 
 @media (max-width: 480px) {
