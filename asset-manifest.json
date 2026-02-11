@@ -1,0 +1,41 @@
+{
+  "files": {
+    "main.css": "/Genova-Labs/static/css/main.4bc208ec.css",
+    "main.js": "/Genova-Labs/static/js/main.1dac8db3.js",
+    "static/js/453.fa6bf927.chunk.js": "/Genova-Labs/static/js/453.fa6bf927.chunk.js",
+    "static/media/bg.mp4": "/Genova-Labs/static/media/bg.b9c62fbd6ae41ae44ded.mp4",
+    "static/media/imgdoc.jpg": "/Genova-Labs/static/media/imgdoc.d76073dde0c1e41c055b.jpg",
+    "static/media/Aspekta-1000.woff2": "/Genova-Labs/static/media/Aspekta-1000.36ed0125806958c9d941.woff2",
+    "static/media/Aspekta-950.woff2": "/Genova-Labs/static/media/Aspekta-950.52bde15fabde89e91fe5.woff2",
+    "static/media/Aspekta-800.woff2": "/Genova-Labs/static/media/Aspekta-800.574b2a9950c45714b38d.woff2",
+    "static/media/Aspekta-850.woff2": "/Genova-Labs/static/media/Aspekta-850.5f0de13a62882acb6c3d.woff2",
+    "static/media/Aspekta-900.woff2": "/Genova-Labs/static/media/Aspekta-900.98a6d8ff4ee49e69fe00.woff2",
+    "static/media/Aspekta-750.woff2": "/Genova-Labs/static/media/Aspekta-750.90079e733a4d4441616a.woff2",
+    "static/media/Aspekta-300.woff2": "/Genova-Labs/static/media/Aspekta-300.6765ca8f6cf3e67c9f07.woff2",
+    "static/media/Aspekta-650.woff2": "/Genova-Labs/static/media/Aspekta-650.bd150ccf4fd15292e45b.woff2",
+    "static/media/Aspekta-700.woff2": "/Genova-Labs/static/media/Aspekta-700.a2dbaa1a04a4fbec8ba4.woff2",
+    "static/media/Aspekta-600.woff2": "/Genova-Labs/static/media/Aspekta-600.0d9978be7b954a9dceed.woff2",
+    "static/media/Aspekta-550.woff2": "/Genova-Labs/static/media/Aspekta-550.26dd1d382d2aaec6b789.woff2",
+    "static/media/Aspekta-500.woff2": "/Genova-Labs/static/media/Aspekta-500.2d9abb9ee3d84c45d6cd.woff2",
+    "static/media/Aspekta-450.woff2": "/Genova-Labs/static/media/Aspekta-450.905a5dff03b87699374c.woff2",
+    "static/media/Aspekta-350.woff2": "/Genova-Labs/static/media/Aspekta-350.09b6930a1bbd5bddbd4f.woff2",
+    "static/media/Aspekta-400.woff2": "/Genova-Labs/static/media/Aspekta-400.9efc7fb5c2a6a521a379.woff2",
+    "static/media/Aspekta-150.woff2": "/Genova-Labs/static/media/Aspekta-150.65c2441661facbdfef7e.woff2",
+    "static/media/Aspekta-250.woff2": "/Genova-Labs/static/media/Aspekta-250.8ccaf0ff38af872469de.woff2",
+    "static/media/Aspekta-200.woff2": "/Genova-Labs/static/media/Aspekta-200.f9ff123832825d2a7925.woff2",
+    "static/media/Aspekta-50.woff2": "/Genova-Labs/static/media/Aspekta-50.304382019f9d8eca071f.woff2",
+    "static/media/Aspekta-100.woff2": "/Genova-Labs/static/media/Aspekta-100.e89dc651573452e11d5f.woff2",
+    "static/media/logo.svg": "/Genova-Labs/static/media/logo.6ce24c58023cc2f8fd88fe9d219db6c6.svg",
+    "static/media/chemistry.svg": "/Genova-Labs/static/media/chemistry.aaafa53e8b02faad72ab3d49683e0db9.svg",
+    "static/media/ai.svg": "/Genova-Labs/static/media/ai.f273e100a67c39bd89c6a42122b8ce75.svg",
+    "static/media/optogenetics.svg": "/Genova-Labs/static/media/optogenetics.6a02e37c13c0ec0f78e4bb24d6f9a9a8.svg",
+    "index.html": "/Genova-Labs/index.html",
+    "main.4bc208ec.css.map": "/Genova-Labs/static/css/main.4bc208ec.css.map",
+    "main.1dac8db3.js.map": "/Genova-Labs/static/js/main.1dac8db3.js.map",
+    "453.fa6bf927.chunk.js.map": "/Genova-Labs/static/js/453.fa6bf927.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.4bc208ec.css",
+    "static/js/main.1dac8db3.js"
+  ]
+}
