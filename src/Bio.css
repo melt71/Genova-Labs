@@ -226,23 +226,24 @@
     display: flex;
     gap: 0px;
     margin-top: 200px;
+    
 }
 
 .cont-box {
     background: #CEF79E;
-    width: 500px;
+    width: 520px;
     height: 400px;
 }
 
 .cont-box1 {
     background: #222F30;
-    width: 500px;
+    width: 520px;
     height: 400px;
 }
 
 .cont-box2 {
     background: #E7E8E1;
-    width: 500px;
+    width: 520px;
     height: 400px;
 }
 
