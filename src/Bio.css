@@ -35,13 +35,13 @@
 /* Video wrapper - starts with margins, expands to full size on scroll */
 .video-wrapper {
     position: absolute;
-    top: 10px;
+    top: 20px;
     /* Top margin - will animate to 0 */
-    left: 10px;
+    left: 40px;
     /* Left margin - will animate to 0 */
-    right: 10px;
+    right: 40px;
     /* Right margin - will animate to 0 */
-    bottom: 10px;
+    bottom: 20px;
     /* Bottom margin - will animate to 0 */
     border-radius: 24px;
     /* Will animate to 0 */
@@ -366,10 +366,10 @@
 
 @media (max-width: 768px) {
     .video-wrapper {
-        top: 5px;
-        left: 5px;
-        right: 5px;
-        bottom: 5px;
+        top: 10px;
+        left: 10px;
+        right: 10px;
+        bottom: 10px;
         border-radius: 16px;
     }
 
