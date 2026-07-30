@@ -2,6 +2,8 @@ import React from 'react'
 import { useEffect, useRef } from "react";
 import gsap from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
+import LocomotiveScroll from "locomotive-scroll";
+import "locomotive-scroll/dist/locomotive-scroll.css";
 import bgvideo from "./bg.mp4"
 import "./Bio.css"
 import "./index.css"
@@ -40,6 +42,28 @@ export default function Bio() {
   const aiImgRef = useRef(null);
   const aiTextRef = useRef(null);
   const aiDescRef = useRef(null);
+
+  useEffect(() => {
+    const locomotiveScroll = new LocomotiveScroll({
+      lenisOptions: {
+        wrapper: window,
+        content: document.documentElement,
+        lerp: 0.1,
+        duration: 1.2,
+        smoothWheel: true,
+      },
+    });
+
+    if (locomotiveScroll.lenis) {
+      locomotiveScroll.lenis.on("scroll", ScrollTrigger.update);
+    }
+
+    return () => {
+      if (locomotiveScroll) {
+        locomotiveScroll.destroy();
+      }
+    };
+  }, []);
 
   useEffect(() => {
     const tl = gsap.timeline();
